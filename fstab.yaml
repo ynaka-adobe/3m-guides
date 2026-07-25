@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url:  https://dita-franklin-worker.adobeaem.workers.dev/ynaka-adobe/3m-guides/main/docs
+    url:  https://dita-franklin-worker.adobeaem.workers.dev/ynakagawa/3m-guides/main/docs
     type: markup
 
